@@ -1,0 +1,20 @@
+[
+  {
+    "_id": "6ada52d174a3e371472be6a4",
+    "id": "6ada52d174a3e371472be6a4",
+    "code": "OnStage",
+    "name": "On Stage",
+    "image": "https://images.unsplash.com/photo-1514525253361-bee8a48790c3?auto=format&fit=crop&w=800&q=80",
+    "order": 1,
+    "description": ""
+  },
+  {
+    "_id": "6ada52d174a3e371472be6a5",
+    "id": "6ada52d174a3e371472be6a5",
+    "code": "OffStage",
+    "name": "Off Stage",
+    "image": "https://images.unsplash.com/photo-1511578314322-379afb476865?auto=format&fit=crop&w=800&q=80",
+    "order": 2,
+    "description": ""
+  }
+]

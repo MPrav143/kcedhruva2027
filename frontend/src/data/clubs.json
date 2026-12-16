@@ -1,0 +1,114 @@
+[
+  {
+    "_id": "6ae8c9efdd2ca8e06d131cd5",
+    "id": "6ae8c9efdd2ca8e06d131cd5",
+    "name": "Science Club",
+    "logo": "https://ik.imagekit.io/kalam/Club%20Logos/scien%20club.png",
+    "tier": "Silver",
+    "description": ""
+  },
+  {
+    "_id": "6ae8a36ddd2ca8e06d131a93",
+    "id": "6ae8a36ddd2ca8e06d131a93",
+    "name": "Riders Club",
+    "logo": "https://ik.imagekit.io/kalam/Club%20Logos/cycle%202.png",
+    "tier": "Silver",
+    "description": ""
+  },
+  {
+    "_id": "6ae8a35cdd2ca8e06d131a8f",
+    "id": "6ae8a35cdd2ca8e06d131a8f",
+    "name": "Quiz Club",
+    "logo": "https://ik.imagekit.io/kalam/Club%20Logos/quiz%20club%20(1).jpg",
+    "tier": "Silver",
+    "description": ""
+  },
+  {
+    "_id": "6ae8a352dd2ca8e06d131a88",
+    "id": "6ae8a352dd2ca8e06d131a88",
+    "name": "IoT Club",
+    "logo": "https://ik.imagekit.io/kalam/Club%20Logos/IoT%20club%20logo.png",
+    "tier": "Silver",
+    "description": ""
+  },
+  {
+    "_id": "6ae8a33cdd2ca8e06d131a84",
+    "id": "6ae8a33cdd2ca8e06d131a84",
+    "name": "Software Development Club",
+    "logo": "https://ik.imagekit.io/kalam/Club%20Logos/SDC%20(2).png",
+    "tier": "Silver",
+    "description": ""
+  },
+  {
+    "_id": "6ae8a32bdd2ca8e06d131a80",
+    "id": "6ae8a32bdd2ca8e06d131a80",
+    "name": "Radio Club",
+    "logo": "https://ik.imagekit.io/kalam/Club%20Logos/RADIO%20CLUB.png",
+    "tier": "Silver",
+    "description": ""
+  },
+  {
+    "_id": "6ae8a31edd2ca8e06d131a7c",
+    "id": "6ae8a31edd2ca8e06d131a7c",
+    "name": "Nature & Yogo Club",
+    "logo": "https://ik.imagekit.io/kalam/Club%20Logos/nature%20and%20yoga.png",
+    "tier": "Silver",
+    "description": ""
+  },
+  {
+    "_id": "6ae8a2fddd2ca8e06d131a76",
+    "id": "6ae8a2fddd2ca8e06d131a76",
+    "name": "Arts and Crafts Club",
+    "logo": "https://ik.imagekit.io/kalam/Club%20Logos/Arts-and-Crafts-Club-.png",
+    "tier": "Silver",
+    "description": ""
+  },
+  {
+    "_id": "6adb7f912a635bc302781229",
+    "id": "6adb7f912a635bc302781229",
+    "name": "Tamil Mandram Club",
+    "logo": "https://ik.imagekit.io/kalam/Club%20Logos/WhatsApp%20Image%202026-10-23%20at%204.38.51%20PM.jpeg",
+    "tier": "Silver",
+    "description": ""
+  },
+  {
+    "_id": "6adb7f832a635bc30278121b",
+    "id": "6adb7f832a635bc30278121b",
+    "name": "Visual Media Club",
+    "logo": "https://ik.imagekit.io/kalam/Club%20Logos/visualmedia%20club.png",
+    "tier": "Silver",
+    "description": ""
+  },
+  {
+    "_id": "6adb7f712a635bc30278120d",
+    "id": "6adb7f712a635bc30278120d",
+    "name": "MyCampus Club",
+    "logo": "https://ik.imagekit.io/kalam/Club%20Logos/my%20campus%20club.png",
+    "tier": "Silver",
+    "description": ""
+  },
+  {
+    "_id": "6adb7f602a635bc3027811ff",
+    "id": "6adb7f602a635bc3027811ff",
+    "name": "Beat and Box Crew",
+    "logo": "https://ik.imagekit.io/kalam/Club%20Logos/beat%20and%20box.png",
+    "tier": "Silver",
+    "description": ""
+  },
+  {
+    "_id": "6adb7f4c2a635bc3027811f1",
+    "id": "6adb7f4c2a635bc3027811f1",
+    "name": "Rhythm and Flair Club",
+    "logo": "https://ik.imagekit.io/kalam/Club%20Logos/rhythm%20and%20flair.png",
+    "tier": "Silver",
+    "description": ""
+  },
+  {
+    "_id": "6adb7f352a635bc3027811e3",
+    "id": "6adb7f352a635bc3027811e3",
+    "name": "Creative Arts Club",
+    "logo": "https://ik.imagekit.io/kalam/Club%20Logos/Creative%20arts%20club.png",
+    "tier": "Silver",
+    "description": ""
+  }
+]

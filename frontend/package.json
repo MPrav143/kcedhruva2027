@@ -1,0 +1,56 @@
+{
+  "name": "frontend",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "sync": "node ../backend/scripts/sync-frontend-cli.js",
+    "prebuild": "node ../backend/scripts/sync-frontend-cli.js",
+    "build": "vite build && node scripts/postbuild.js",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist",
+    "lint": "eslint .",
+    "preview": "vite preview",
+    "test:load-a": "node load-tests/run-scenario-a.js",
+    "test:load-b": "node load-tests/run-scenario-b.js",
+    "test:imagekit": "node load-tests/test-imagekit-delivery.js"
+  },
+  "dependencies": {
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@mui/material": "^7.3.8",
+    "@tailwindcss/vite": "^4.1.18",
+    "axios": "^1.13.5",
+    "framer-motion": "^12.32.0",
+    "html5-qrcode": "^2.3.8",
+    "lucide-react": "^0.563.0",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-fast-marquee": "^1.6.5",
+    "react-router-dom": "^7.13.0",
+    "react-simple-chatbot": "^0.5.0",
+    "react-tsparticles": "^2.12.2",
+    "recharts": "^3.7.0",
+    "tailwindcss": "^4.1.18",
+    "tsparticles": "^3.9.1",
+    "tsparticles-slim": "^2.12.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/react": "^19.2.5",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^5.1.1",
+    "autocannon": "^8.0.0",
+    "eslint": "^9.39.1",
+    "eslint-plugin-react-hooks": "^7.0.1",
+    "eslint-plugin-react-refresh": "^0.4.24",
+    "gh-pages": "^6.3.0",
+    "globals": "^16.5.0",
+    "vite": "npm:rolldown-vite@7.2.5"
+  },
+  "overrides": {
+    "vite": "npm:rolldown-vite@7.2.5"
+  }
+}

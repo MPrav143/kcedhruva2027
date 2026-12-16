@@ -1,0 +1,554 @@
+[
+  {
+    "_id": "6ae19f0830ce4db4105322c3",
+    "id": "6ae19f0830ce4db4105322c3",
+    "name": "Cultural Fest",
+    "code": "Cultural Fest",
+    "image": "https://ik.imagekit.io/kalam/Event%20Cards/Categories/Cultural%20Fest.png",
+    "description": "",
+    "order": 1,
+    "isActive": true,
+    "subcategories": [
+      {
+        "_id": "6b22a7c89cd0c957558f0da4",
+        "id": "6b22a7c89cd0c957558f0da4",
+        "name": "OnStage",
+        "code": "OnStage",
+        "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub%20Categories/OnStage.png",
+        "description": "",
+        "order": 1,
+        "isActive": true,
+        "subcategories": []
+      },
+      {
+        "_id": "6b22a7d59cd0c957558f0dad",
+        "id": "6b22a7d59cd0c957558f0dad",
+        "name": "OffStage",
+        "code": "OffStage",
+        "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub%20Categories/OffStage.png",
+        "description": "",
+        "order": 1,
+        "isActive": true,
+        "subcategories": []
+      }
+    ]
+  },
+  {
+    "_id": "6ae19cbab1ef477274f4cf52",
+    "id": "6ae19cbab1ef477274f4cf52",
+    "name": "Technical Fest",
+    "code": "Technical",
+    "image": "https://ik.imagekit.io/kalam/Event%20Cards/Categories/Technical%20Fest.png",
+    "description": "Hands-on workshops, coding hackathons, paper presentations, and engineering challenges.",
+    "order": 2,
+    "isActive": true,
+    "subcategories": [
+      {
+        "_id": "6b22a084784e3672530b7820",
+        "id": "6b22a084784e3672530b7820",
+        "name": "Artificial Intelligence & Data Science",
+        "code": "AIDS",
+        "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub%20Categories/Neon%20AI%20and%20Data%20Science%20Nexus.png",
+        "description": "Explore machine learning, generative AI, predictive analytics, and intelligent systems.",
+        "order": 1,
+        "isActive": true,
+        "subcategories": [
+          {
+            "_id": "6b22a084784e3672530b781d",
+            "id": "6b22a084784e3672530b781d",
+            "name": "Technical Events",
+            "code": "Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Technical%20Event%20Card.png",
+            "description": "Competitions, coding battles, paper presentations, design challenges, and engineering contests.",
+            "order": 1,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b781e",
+            "id": "6b22a084784e3672530b781e",
+            "name": "Non Technical Events",
+            "code": "Non Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Non%20Technical%20Event%20Card.png",
+            "description": "Fun strategic games, quizzes, treasure hunts, and quick-thinking challenges.",
+            "order": 2,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b781f",
+            "id": "6b22a084784e3672530b781f",
+            "name": "Workshop",
+            "code": "Workshop",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Workshop%20Card.png",
+            "description": "Hands-on expert-led technical workshops and live industry demonstrations.",
+            "order": 3,
+            "isActive": true,
+            "subcategories": []
+          }
+        ]
+      },
+      {
+        "_id": "6b22a084784e3672530b782c",
+        "id": "6b22a084784e3672530b782c",
+        "name": "Civil Engineering",
+        "code": "CIVIL",
+        "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub%20Categories/Civil%20Engineering%20at%20Sunset.png",
+        "description": "Structural modeling, smart urban design, surveying, and sustainable infrastructure.",
+        "order": 2,
+        "isActive": true,
+        "subcategories": [
+          {
+            "_id": "6b22a084784e3672530b7829",
+            "id": "6b22a084784e3672530b7829",
+            "name": "Technical Events",
+            "code": "Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Technical%20Event%20Card.png",
+            "description": "Competitions, coding battles, paper presentations, design challenges, and engineering contests.",
+            "order": 1,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b782a",
+            "id": "6b22a084784e3672530b782a",
+            "name": "Non Technical Events",
+            "code": "Non Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Non%20Technical%20Event%20Card.png",
+            "description": "Fun strategic games, quizzes, treasure hunts, and quick-thinking challenges.",
+            "order": 2,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b782b",
+            "id": "6b22a084784e3672530b782b",
+            "name": "Workshop",
+            "code": "Workshop",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Workshop%20Card.png",
+            "description": "Hands-on expert-led technical workshops and live industry demonstrations.",
+            "order": 3,
+            "isActive": true,
+            "subcategories": []
+          }
+        ]
+      },
+      {
+        "_id": "6b22a084784e3672530b7830",
+        "id": "6b22a084784e3672530b7830",
+        "name": "Computer Science and Design & Technology",
+        "code": "CSD",
+        "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub%20Categories/Futuristic%20CSDT%20Cybertech%20Command%20Center.png",
+        "description": "UI/UX design thinking, interactive digital media, AR/VR, and creative engineering.",
+        "order": 3,
+        "isActive": true,
+        "subcategories": [
+          {
+            "_id": "6b22a084784e3672530b782d",
+            "id": "6b22a084784e3672530b782d",
+            "name": "Technical Events",
+            "code": "Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Technical%20Event%20Card.png",
+            "description": "Competitions, coding battles, paper presentations, design challenges, and engineering contests.",
+            "order": 1,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b782e",
+            "id": "6b22a084784e3672530b782e",
+            "name": "Non Technical Events",
+            "code": "Non Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Non%20Technical%20Event%20Card.png",
+            "description": "Fun strategic games, quizzes, treasure hunts, and quick-thinking challenges.",
+            "order": 2,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b782f",
+            "id": "6b22a084784e3672530b782f",
+            "name": "Workshop",
+            "code": "Workshop",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Workshop%20Card.png",
+            "description": "Hands-on expert-led technical workshops and live industry demonstrations.",
+            "order": 3,
+            "isActive": true,
+            "subcategories": []
+          }
+        ]
+      },
+      {
+        "_id": "6b22a084784e3672530b7824",
+        "id": "6b22a084784e3672530b7824",
+        "name": "Computer Science & Engineering (Cyber Security)",
+        "code": "CSE-CS",
+        "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub%20Categories/Cybersecurity%20Coding%20Command%20Center.png",
+        "description": "Dive into ethical hacking, network defense, cryptography, and CTF challenges.",
+        "order": 5,
+        "isActive": true,
+        "subcategories": [
+          {
+            "_id": "6b22a084784e3672530b7821",
+            "id": "6b22a084784e3672530b7821",
+            "name": "Technical Events",
+            "code": "Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Technical%20Event%20Card.png",
+            "description": "Competitions, coding battles, paper presentations, design challenges, and engineering contests.",
+            "order": 1,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b7822",
+            "id": "6b22a084784e3672530b7822",
+            "name": "Non Technical Events",
+            "code": "Non Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Non%20Technical%20Event%20Card.png",
+            "description": "Fun strategic games, quizzes, treasure hunts, and quick-thinking challenges.",
+            "order": 2,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b7823",
+            "id": "6b22a084784e3672530b7823",
+            "name": "Workshop",
+            "code": "Workshop",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Workshop%20Card.png",
+            "description": "Hands-on expert-led technical workshops and live industry demonstrations.",
+            "order": 3,
+            "isActive": true,
+            "subcategories": []
+          }
+        ]
+      },
+      {
+        "_id": "6b22a084784e3672530b7834",
+        "id": "6b22a084784e3672530b7834",
+        "name": "Electronics & Communication Engineering",
+        "code": "ECE",
+        "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub%20Categories/Neon%20ECE%20Signal%20Nexus.png",
+        "description": "Embedded systems, IoT innovations, signal processing, and robotics.",
+        "order": 6,
+        "isActive": true,
+        "subcategories": [
+          {
+            "_id": "6b22a084784e3672530b7831",
+            "id": "6b22a084784e3672530b7831",
+            "name": "Technical Events",
+            "code": "Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Technical%20Event%20Card.png",
+            "description": "Competitions, coding battles, paper presentations, design challenges, and engineering contests.",
+            "order": 1,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b7832",
+            "id": "6b22a084784e3672530b7832",
+            "name": "Non Technical Events",
+            "code": "Non Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Non%20Technical%20Event%20Card.png",
+            "description": "Fun strategic games, quizzes, treasure hunts, and quick-thinking challenges.",
+            "order": 2,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b7833",
+            "id": "6b22a084784e3672530b7833",
+            "name": "Workshop",
+            "code": "Workshop",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Workshop%20Card.png",
+            "description": "Hands-on expert-led technical workshops and live industry demonstrations.",
+            "order": 3,
+            "isActive": true,
+            "subcategories": []
+          }
+        ]
+      },
+      {
+        "_id": "6b22a084784e3672530b7838",
+        "id": "6b22a084784e3672530b7838",
+        "name": "Electrical & Electronics Engineering",
+        "code": "EEE",
+        "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub%20Categories/Electrified%20EEE%20Power%20Grid%20at%20Dusk.png",
+        "description": "Power electronics, smart grids, electric mobility, and automation circuits.",
+        "order": 7,
+        "isActive": true,
+        "subcategories": [
+          {
+            "_id": "6b22a084784e3672530b7835",
+            "id": "6b22a084784e3672530b7835",
+            "name": "Technical Events",
+            "code": "Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Technical%20Event%20Card.png",
+            "description": "Competitions, coding battles, paper presentations, design challenges, and engineering contests.",
+            "order": 1,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b7836",
+            "id": "6b22a084784e3672530b7836",
+            "name": "Non Technical Events",
+            "code": "Non Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Non%20Technical%20Event%20Card.png",
+            "description": "Fun strategic games, quizzes, treasure hunts, and quick-thinking challenges.",
+            "order": 2,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b7837",
+            "id": "6b22a084784e3672530b7837",
+            "name": "Workshop",
+            "code": "Workshop",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Workshop%20Card.png",
+            "description": "Hands-on expert-led technical workshops and live industry demonstrations.",
+            "order": 3,
+            "isActive": true,
+            "subcategories": []
+          }
+        ]
+      },
+      {
+        "_id": "6b22a084784e3672530b783c",
+        "id": "6b22a084784e3672530b783c",
+        "name": "Electronics & Telecommunication Engineering & VLSI",
+        "code": "ETE-VLSI",
+        "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub%20Categories/Neon%20ETE%20&%20VLSI%20Semiconductor%20Lab.png",
+        "description": "ASIC design, FPGA architecture, wireless networks, and semiconductor engineering.",
+        "order": 8,
+        "isActive": true,
+        "subcategories": [
+          {
+            "_id": "6b22a084784e3672530b7839",
+            "id": "6b22a084784e3672530b7839",
+            "name": "Technical Events",
+            "code": "Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Technical%20Event%20Card.png",
+            "description": "Competitions, coding battles, paper presentations, design challenges, and engineering contests.",
+            "order": 1,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b783a",
+            "id": "6b22a084784e3672530b783a",
+            "name": "Non Technical Events",
+            "code": "Non Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Non%20Technical%20Event%20Card.png",
+            "description": "Fun strategic games, quizzes, treasure hunts, and quick-thinking challenges.",
+            "order": 2,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b783b",
+            "id": "6b22a084784e3672530b783b",
+            "name": "Workshop",
+            "code": "Workshop",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Workshop%20Card.png",
+            "description": "Hands-on expert-led technical workshops and live industry demonstrations.",
+            "order": 3,
+            "isActive": true,
+            "subcategories": []
+          }
+        ]
+      },
+      {
+        "_id": "6b22a084784e3672530b7828",
+        "id": "6b22a084784e3672530b7828",
+        "name": "Information Technology",
+        "code": "IT",
+        "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub%20Categories/Neon%20IT%20Cloud%20Computing%20Network.png",
+        "description": "Full-stack software engineering, cloud architectures, rapid prototyping, and web tech.",
+        "order": 9,
+        "isActive": true,
+        "subcategories": [
+          {
+            "_id": "6b22a084784e3672530b7825",
+            "id": "6b22a084784e3672530b7825",
+            "name": "Technical Events",
+            "code": "Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Technical%20Event%20Card.png",
+            "description": "Competitions, coding battles, paper presentations, design challenges, and engineering contests.",
+            "order": 1,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b7826",
+            "id": "6b22a084784e3672530b7826",
+            "name": "Non Technical Events",
+            "code": "Non Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Non%20Technical%20Event%20Card.png",
+            "description": "Fun strategic games, quizzes, treasure hunts, and quick-thinking challenges.",
+            "order": 2,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b7827",
+            "id": "6b22a084784e3672530b7827",
+            "name": "Workshop",
+            "code": "Workshop",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Workshop%20Card.png",
+            "description": "Hands-on expert-led technical workshops and live industry demonstrations.",
+            "order": 3,
+            "isActive": true,
+            "subcategories": []
+          }
+        ]
+      },
+      {
+        "_id": "6b22a084784e3672530b7840",
+        "id": "6b22a084784e3672530b7840",
+        "name": "Mechanical Engineering",
+        "code": "MECH",
+        "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub%20Categories/Neon%20Mechanical%20Engineering%20Workshop.png",
+        "description": "CAD/CAM fabrication, thermal systems, robotics mechanisms, and industrial design.",
+        "order": 10,
+        "isActive": true,
+        "subcategories": [
+          {
+            "_id": "6b22a084784e3672530b783d",
+            "id": "6b22a084784e3672530b783d",
+            "name": "Technical Events",
+            "code": "Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Technical%20Event%20Card.png",
+            "description": "Competitions, coding battles, paper presentations, design challenges, and engineering contests.",
+            "order": 1,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b783e",
+            "id": "6b22a084784e3672530b783e",
+            "name": "Non Technical Events",
+            "code": "Non Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Non%20Technical%20Event%20Card.png",
+            "description": "Fun strategic games, quizzes, treasure hunts, and quick-thinking challenges.",
+            "order": 2,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b783f",
+            "id": "6b22a084784e3672530b783f",
+            "name": "Workshop",
+            "code": "Workshop",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Workshop%20Card.png",
+            "description": "Hands-on expert-led technical workshops and live industry demonstrations.",
+            "order": 3,
+            "isActive": true,
+            "subcategories": []
+          }
+        ]
+      },
+      {
+        "_id": "6b22a084784e3672530b7844",
+        "id": "6b22a084784e3672530b7844",
+        "name": "Management Studies",
+        "code": "MBA",
+        "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub%20Categories/Futuristic%20MBA%20Global%20Strategy%20Banner.png",
+        "description": "Business strategy pitch, financial simulations, marketing war rooms, and leadership.",
+        "order": 11,
+        "isActive": true,
+        "subcategories": [
+          {
+            "_id": "6b22a084784e3672530b7841",
+            "id": "6b22a084784e3672530b7841",
+            "name": "Technical Events",
+            "code": "Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Technical%20Event%20Card.png",
+            "description": "Competitions, coding battles, paper presentations, design challenges, and engineering contests.",
+            "order": 1,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b7842",
+            "id": "6b22a084784e3672530b7842",
+            "name": "Non Technical Events",
+            "code": "Non Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Non%20Technical%20Event%20Card.png",
+            "description": "Fun strategic games, quizzes, treasure hunts, and quick-thinking challenges.",
+            "order": 2,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b7843",
+            "id": "6b22a084784e3672530b7843",
+            "name": "Workshop",
+            "code": "Workshop",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Workshop%20Card.png",
+            "description": "Hands-on expert-led technical workshops and live industry demonstrations.",
+            "order": 3,
+            "isActive": true,
+            "subcategories": []
+          }
+        ]
+      },
+      {
+        "_id": "6b22a084784e3672530b7848",
+        "id": "6b22a084784e3672530b7848",
+        "name": "Computer Applications",
+        "code": "MCA",
+        "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub%20Categories/MCA%20Neon%20Cyber%20Learning%20World.png",
+        "description": "Applied software development, database engineering, algorithms, and app innovation.",
+        "order": 12,
+        "isActive": true,
+        "subcategories": [
+          {
+            "_id": "6b22a084784e3672530b7845",
+            "id": "6b22a084784e3672530b7845",
+            "name": "Technical Events",
+            "code": "Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Technical%20Event%20Card.png",
+            "description": "Competitions, coding battles, paper presentations, design challenges, and engineering contests.",
+            "order": 1,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b7846",
+            "id": "6b22a084784e3672530b7846",
+            "name": "Non Technical Events",
+            "code": "Non Technical Events",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Non%20Technical%20Event%20Card.png",
+            "description": "Fun strategic games, quizzes, treasure hunts, and quick-thinking challenges.",
+            "order": 2,
+            "isActive": true,
+            "subcategories": []
+          },
+          {
+            "_id": "6b22a084784e3672530b7847",
+            "id": "6b22a084784e3672530b7847",
+            "name": "Workshop",
+            "code": "Workshop",
+            "image": "https://ik.imagekit.io/kalam/Event%20Cards/Sub-SubCategories/Workshop%20Card.png",
+            "description": "Hands-on expert-led technical workshops and live industry demonstrations.",
+            "order": 3,
+            "isActive": true,
+            "subcategories": []
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "_id": "6ae19cbab1ef477274f4cf57",
+    "id": "6ae19cbab1ef477274f4cf57",
+    "name": "Sports Meet",
+    "code": "Sports",
+    "image": "https://ik.imagekit.io/kalam/Event%20Cards/Categories/Sports%20Meet.png",
+    "description": "Exciting fun challenges, managerial simulations, gaming and quizzes.",
+    "order": 3,
+    "isActive": true,
+    "subcategories": []
+  }
+]

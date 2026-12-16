@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "syncId": "frontend_sync_1797437102602_777rjd",
+  "generatedAt": "2026-12-16T16:05:03.262Z",
+  "generatedBy": "DhruvaTeam@kce.ac.in",
+  "targetDirectory": "E:\\Projects\\Dhruva Website\\Dhruva Website V2 2027\\frontend\\src\\data",
+  "datasetStats": {
+    "eventsCount": 0,
+    "technicalCount": 0,
+    "culturalOnStageCount": 0,
+    "culturalOffStageCount": 0,
+    "nonTechnicalCount": 0,
+    "categoriesCount": 3,
+    "passesCount": 3,
+    "siteConfigCount": 34,
+    "clubsCount": 14,
+    "pastEventsCount": 0,
+    "totalRecords": 54
+  },
+  "files": [
+    {
+      "filename": "events.json",
+      "relativePath": "src/data/events.json",
+      "size": 2,
+      "checksum": "sha256-4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "filename": "categories.json",
+      "relativePath": "src/data/categories.json",
+      "size": 23948,
+      "checksum": "sha256-c9edf933628ca73d3075a0edc63f7760834a036e9ee1c1b7efd54e578c828469"
+    },
+    {
+      "filename": "passes.json",
+      "relativePath": "src/data/passes.json",
+      "size": 5281,
+      "checksum": "sha256-c125078292e2bc33a70f5641034a984c717401858f395a8c722a2d89f774e4a7"
+    },
+    {
+      "filename": "siteConfig.json",
+      "relativePath": "src/data/siteConfig.json",
+      "size": 3504,
+      "checksum": "sha256-750ad14aec391ecedc6fc05c6f5c95b73d0c798b90fe54d55c40b7dc6adecae2"
+    },
+    {
+      "filename": "clubs.json",
+      "relativePath": "src/data/clubs.json",
+      "size": 3391,
+      "checksum": "sha256-88012cb3faa59ce52c162be7634b938fd4c69048c26e877668eacfb162d1242f"
+    },
+    {
+      "filename": "pastEvents.json",
+      "relativePath": "src/data/pastEvents.json",
+      "size": 2,
+      "checksum": "sha256-4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "filename": "technical-events.json",
+      "relativePath": "src/data/events/technical-events.json",
+      "size": 2,
+      "checksum": "sha256-4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "filename": "cultural-onstage-events.json",
+      "relativePath": "src/data/events/cultural-onstage-events.json",
+      "size": 2,
+      "checksum": "sha256-4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "filename": "cultural-offstage-events.json",
+      "relativePath": "src/data/events/cultural-offstage-events.json",
+      "size": 2,
+      "checksum": "sha256-4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "filename": "non-technical-events.json",
+      "relativePath": "src/data/events/non-technical-events.json",
+      "size": 2,
+      "checksum": "sha256-4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    },
+    {
+      "filename": "events.json",
+      "relativePath": "src/data/events/events.json",
+      "size": 2,
+      "checksum": "sha256-4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945"
+    }
+  ]
+}
